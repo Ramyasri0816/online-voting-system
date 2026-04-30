@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Admin Dashboard</title>
+<link rel="stylesheet" href="style.css">
+<script defer src="app.js"></script>
+</head>
+
+<body onload="loadAdmin()">
+
+<div class="container">
+<div class="card wide">
+
+<h2>Admin Dashboard</h2>
+
+<div class="row center">
+<button class="success" onclick="startElection()">Start Election</button>
+<button class="danger" onclick="stopElection()">Stop Election</button>
+<button class="danger" onclick="resetElection()">Reset Election</button>
+</div>
+
+<h3>Add Candidate</h3>
+
+<!-- ✅ FIXED ALIGNMENT WRAPPER -->
+<div class="candidate-form">
+
+<input id="cname" placeholder="Full Name">
+<input id="cparty" placeholder="Party">
+<input id="cmotto" placeholder="Motto">
+<textarea id="cschemes" placeholder="Schemes"></textarea>
+<textarea id="cbenefits" placeholder="Benefits"></textarea>
+
+<button class="primary" onclick="addCandidate()">Add Candidate</button>
+
+</div>
+
+<h3>Candidate List</h3>
+<div id="candidateList" class="admin-grid"></div>
+
+<h3>Live Results</h3>
+<div id="results"></div>
+
+<button class="logout" onclick="logout()">Logout</button>
+
+</div>
+</div>
+
+</body>
+</html>

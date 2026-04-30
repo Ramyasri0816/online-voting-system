@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Online Voting Portal</title>
+<link rel="stylesheet" href="style.css">
+<script defer src="app.js"></script>
+</head>
+<body>
+
+<div class="container">
+<div class="card">
+
+<h1>Online Voting Portal</h1>
+
+<div class="tabs">
+<button onclick="showLogin()">Login</button>
+<button onclick="showRegister()">Register</button>
+</div>
+
+<div id="loginBox" class="form">
+<input id="loginUser" placeholder="Username">
+<input id="loginPass" type="password" placeholder="Password">
+<button class="primary" onclick="login()">Login</button>
+</div>
+
+<div id="registerBox" class="form hidden">
+<input id="regId" placeholder="Voter ID">
+<input id="regUser" placeholder="Username">
+<input id="regPass" type="password" placeholder="Password">
+<input id="regMobile" placeholder="Mobile Number">
+<button class="primary" onclick="register()">Create Account</button>
+</div>
+
+</div>
+</div>
+
+</body>
+</html>
